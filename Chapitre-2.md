@@ -52,6 +52,7 @@ Attention, tous les processeurs d'une même génération ne sont pas nécessaire
 
 | Socket | Modèle de CPU | Plage de fréquences |
 | ------ | ------------- | ------------------- |
+| 1700 | Intel Socket Support pour la 14ième, 13ième et 12ième génération Intel Ceole Pentium Gold et Celeron Processeur | Max 3,4 GHz |
 | 1366 | Intel Core i7<br>Intel Core i7 Extreme Edition<br>Intel Xeon | 2400 - 3200 MHz |
 | 1156 | Intel Celeron Dual-Core<br>Intel Core i3<br>Intel Core i5<br>Intel Core i7<br>Intel Pentium Dual-Core<br>Intel Xeon | 1867 - 3600 MHz |
 | AM4 | AMD A6, A8, A10 et A12<br>AMD Ryzen (tous) | 2800 - 4000 MHz |
@@ -80,6 +81,8 @@ Les ports PCI (*Peripheral Component Interconnect*) sont des ports génériques 
 ![pcie](images/pcie.jpg)
 
 Étant donné que les périphériques PCIe peuvent être de nombreux types (cartes graphiques, interfaces réseau ou wifi, stockage NVMe), la quantité de données transmis par ces ports peuvent être variable, et donc leurs tailles peuvent être différentes. Il y a 4 tailles possibles: x1, x4, x8 et x16. Le standard PCIe permet cependant que des périphériques de petite taille soient utilisés dans les ports de taille plus grande.
+
+![pcie](images/img_hdd_nvme.webp)
 
 ### Ports SATA
 ![sata](images/sata.jpg)
