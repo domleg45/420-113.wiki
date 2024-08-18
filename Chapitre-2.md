@@ -52,7 +52,7 @@ Attention, tous les processeurs d'une même génération ne sont pas nécessaire
 
 | Socket | Modèle de CPU | Plage de fréquences |
 | ------ | ------------- | ------------------- |
-| 1700 | Intel Socket Support pour la 14ième, 13ième et 12ième génération Intel Ceole Pentium Gold et Celeron Processeur | Max 3,4 GHz |
+| 1700 | Intel Socket Support pour <br>la 14ième, 13ième et 12ième génération<br> Intel Core Pentium Gold <br>Celeron Processeur | Max 3,4 GHz |
 | 1366 | Intel Core i7<br>Intel Core i7 Extreme Edition<br>Intel Xeon | 2400 - 3200 MHz |
 | 1156 | Intel Celeron Dual-Core<br>Intel Core i3<br>Intel Core i5<br>Intel Core i7<br>Intel Pentium Dual-Core<br>Intel Xeon | 1867 - 3600 MHz |
 | AM4 | AMD A6, A8, A10 et A12<br>AMD Ryzen (tous) | 2800 - 4000 MHz |
