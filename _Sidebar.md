@@ -14,19 +14,21 @@
 
 ## [Chapitre 6 - Intro à linux](https://github.com/domleg45/420-113/wiki/Chapitre-6)
 
-## [Chapitre 7-8 - Utilisateurs et permissions](https://github.com/domleg45/420-113/wiki/Chapitre-7-et-8)
+## [Chapitre 7-8 - Programmation *bash*](https://github.com/domleg45/420-113/wiki/Chapitre-7-et-8)
 
-## [Chapitre 9 - Installation de programmes](https://github.com/domleg45/420-113/wiki/Chapitre-9)
+## [Chapitre 9-10 - Utilisateurs et permissions](https://github.com/domleg45/420-113/wiki/Chapitre-9-et-10)
 
-## [Chapitre 10 - Exécutables et processus](https://github.com/domleg45/420-113/wiki/Chapitre-10)
+## [Chapitre 11 - Installation de programmes](https://github.com/domleg45/420-113/wiki/Chapitre-11)
 
-## [Chapitre 11 - Utilitaires et ligne de commande](https://github.com/domleg45/420-113/wiki/Chapitre-11)
+## [Chapitre 12 - Exécutables et processus](https://github.com/domleg45/420-113/wiki/Chapitre-12)
 
-## [Chapitre 12.1 - Système de fichiers](https://github.com/domleg45/420-113/wiki/Chapitre-12.1)
+## [Chapitre 13 - Utilitaires et ligne de commande](https://github.com/domleg45/420-113/wiki/Chapitre-13)
 
-## [Chapitre 12.2 - Journaux système](https://github.com/domleg45/420-113/wiki/Chapitre-12.2)
+## [Chapitre 14.1 - Système de fichiers](https://github.com/domleg45/420-113/wiki/Chapitre-14.1)
 
-## [Chapitre 13-14 - Programmation *bash*](https://github.com/domleg45/420-113/wiki/Chapitre-13-et-14)
+## [Chapitre 14.2 - Journaux système](https://github.com/domleg45/420-113/wiki/Chapitre-14.2)
+
+
 
 
 
