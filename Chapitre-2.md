@@ -40,6 +40,13 @@ Ensemble de composantes électroniques interreliées permettant de contrôler l'
 ![nbsb](images/nbsb.svg)
 [*source: https://commons.wikimedia.org/wiki/File:Motherboard_diagram.svg*](https://commons.wikimedia.org/wiki/File:Motherboard_diagram.svg)
 
+
+![nbsb](images/fsb2.jpg)
+[*source: https://leechangyo.github.io/cs/2020/05/19/24.Computer-system-Bus/
+*](hhttps://leechangyo.github.io/cs/2020/05/19/24.Computer-system-Bus/
+)
+
+
 Traditionnellement, le *chipset* est divisé en 2 parties : *Northbridge* et *Southbridge*:
 + Northbridge est l'ensemble de circuits permettant la communication entre le CPU, la RAM, la carte graphique ou tout autre périphérique qui nécessite des performances élevées. 
 + Southbridge sert à gérer les communications entre Northbridge et les périphériques de performance moindre (USB, disques et réseau notamment).
