@@ -71,13 +71,13 @@ La RAM (*Random Access Memory*) permet de stocker les instructions des programme
 
 La plupart des PC actuels utilisent des modules de mémoire *DIMM* (*Dual Inline Memory Module*) dont la taille (comptée en "pins", qui est le nombre de points de contacts électroniques qu'elle contient) peut varier de 100 à 288 pins selon le type. Il existe aussi des modules SO-DIMM (260 pins) ou encore Micro-DIMM (172 pins, DDR2 seulement), qui sont plus petits que des modules DIMM habituels et sont utilisés dans des ordinateurs portables principalement.
 
-La technologie utilisée pour transférer les données entre la carte-mère et le module de mémoire définit le type de la RAM. Aujourd'hui, le type le plus répandu et le plus performant est DDR4. 
+La technologie utilisée pour transférer les données entre la carte-mère et le module de mémoire définit le type de la RAM. Aujourd'hui, le type le plus répandu est DDR4. Le plus performant et bientôt le plus répandu est DDR5. Avec la diminution de prix, le DDR5 devrait devenir le plus populaire très bientôt.
 
 Enfin, le dernier paramètre de la mémoire RAM est sa fréquence, qui se mesure en MHz. Ce nombre désigne le nombre d'opérations de lecture ou d'écriture à la seconde que la mémoire peut supporter (2600 MHz correspond à 2,6 milliards d'opérations à la seconde); mais attention, la limite de la carte-mère est déterminante: si celle-ci est limitée à 2133 MHz, un module de RAM de 2600 MHz sera limité à 2133 MHz.
 
 La carte-mère définit aussi la limite de quantité de données qu'elle peut supporter: en effet, si la carte-mère est limitée à 32 Go de RAM, il est inutile d'ajouter de la RAM au-delà de 32 Go.
 
-ATTENTION: Pour la mémoire DDR4, la plupart des cartes-mère peuvent s'ajuster à n'importe quelle configuration des modules RAM; cependant il est recommandé de se référer au manuel du fabricat car parfois certaines configurations permettent d'atteindre de meilleurs performances.
+ATTENTION: Pour la mémoire DDR4 et DDR5, la plupart des cartes-mère peuvent s'ajuster à n'importe quelle configuration des modules RAM; cependant il est recommandé de se référer au manuel du fabricat car parfois certaines configurations permettent d'atteindre de meilleurs performances.
 
 ![dimm](images/dimm.jpg)
 
@@ -90,6 +90,7 @@ Les ports PCI (*Peripheral Component Interconnect*) sont des ports génériques 
 Étant donné que les périphériques PCIe peuvent être de nombreux types (cartes graphiques, interfaces réseau ou wifi, stockage NVMe), la quantité de données transmis par ces ports peuvent être variable, et donc leurs tailles peuvent être différentes. Il y a 4 tailles possibles: x1, x4, x8 et x16. Le standard PCIe permet cependant que des périphériques de petite taille soient utilisés dans les ports de taille plus grande.
 
 ![pcie](images/img_hdd_nvme.webp)
+[source: https://www.frandroid.com/guide-dachat/guides-dachat-hardware/833340_ssd-m-2-nvme](https://www.frandroid.com/guide-dachat/guides-dachat-hardware/833340_ssd-m-2-nvme)
 
 ### Ports SATA
 ![sata](images/sata.jpg)
