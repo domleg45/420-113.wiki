@@ -105,6 +105,8 @@ Les ports USB (*Universal Serial Bus*), bien connus, servent à connecter une fo
 
 La norme USB a beaucoup évolé depuis sa création: en conséquence il existe plusieurs types de connecteurs et de vitesses de transfert. Par exemple, entre USB-2 et USB-3, les taux de transferts sont passés de 480 Mbps à 5 Gbps (puis à 40 Gbps avec USB-4). Afin de distinguer les ports rapides des ports lents, on donne la couleur bleue aux ports USB-3.
 
+Les nouveaux ordinateurs vendus aujourd'hui, tendent à livrer également un ou plusieurs connecteur usb-c. Ce type est réversible. Il peut être connecté dans le sens inverse contrairement au prise traditionnelle USB.
+
 ### Ports PS/2
 ![ps2](images/ps2.jpg)
 Cette norme remonte au milieu des années 1980: elle était utilisée pour connecter les claviers et les souris avant l'invention de USB.
