@@ -15,6 +15,8 @@ Les PC, serveurs et autres ordinateurs peuvent avoir différentes tailles; ainsi
 | Micro ATX | 244 x 244  | Ordinateurs de bureau  |
 | Mini ITX | 170 x 170  | Ordinateurs de bureau et "mini-PC"  |
 
+![Format](https://upload.wikimedia.org/wikipedia/commons/1/11/VIA_Mini-ITX_Form_Factor_Comparison.jpg)
+[*source: https://upload.wikimedia.org/wikipedia/commons/1/11/VIA_Mini-ITX_Form_Factor_Comparison.jpg*](https://upload.wikimedia.org/wikipedia/commons/1/11/VIA_Mini-ITX_Form_Factor_Comparison.jpg)
 
 ## Alimentation 
 Le bloc d'alimentation doit subvenir aux besoins de toutes les composantes. Certaines d'entre elles reçoivent leur alimentation via la carte-mère (par exemple, la mémoire, les ports USB, etc.), mais d'autres doivent parfois être directement branchées sur le bloc d'alimentation (notamment les disques et certaines cartes graphiques). Ainsi, le nombre et le type de ses connecteurs et sa puissance totale sont des paramètre importants.
