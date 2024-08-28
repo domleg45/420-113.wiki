@@ -8,7 +8,7 @@ Les PC, serveurs et autres ordinateurs peuvent avoir différentes tailles; ainsi
 
 | Nom | Dimensions (mm) | Usage |
 | --- | --------------- | ----- |
-| ATX | 205 x 244  | Ordinateurs personnels génériques; le format le plus répandu  |
+| ATX | 305 x 244  | Ordinateurs personnels génériques; le format le plus répandu  |
 | BTX | 325 x 267  | Ordinateurs personnels génériques; devait succéder à ATX mais n'a pas eu le succès souhaité  |
 | CEB | 305 x 267  | Serveurs  |
 | EEB | 305 x 330  | Serveurs  |
