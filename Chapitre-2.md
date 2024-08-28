@@ -116,6 +116,8 @@ Utilisée pour connecter les moniteurs avant l'apparition des connecteurs DVI.
 ![serial](images/serial.jpg)
 Le port série (ici la spécification DE-9) est très ancien: il a initialement été conçu dans les années 1950! On le retrouve sur certaines cartes-mère car, malgré qu'il n'est pratiquement plus utilisé dans des périphériques grand public, il est très simple à utiliser et en conséquence peut être très utile pour des périphériques faits sur mesure, des prototypes, etc. On le retrouve aussi dans certaines composantes de réseaux informatiques comme des routeurs ou des commutateurs.
 
+
+
 ## Autres composantes
 
 ### Cavaliers ("jumpers")
@@ -130,6 +132,9 @@ Bouton utilisé pour réinitialiser la configuration du BIOS.
 ![pile](images/pile.jpg)
 La pile permet au PC de recevoir un minimum d'alimentation lorsqu'il est éteint ou débranché. Ceci lui permet de conserver son horloge interne et les données de configuration du BIOS. Donc, enlever la pile a pour effet de réinitialiser entièrement les paramètres du BIOS.
 
+### Pnp (Plug and Play)
+Le plug and play (l'abréviation PnP est également utilisée), qui signifie « connecter et jouer » ou « brancher et utiliser », est une technique permettant aux [systèmes d'exploitation](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation) qui l'intègrent de reconnaître rapidement et automatiquement les périphériques compatibles avec cette technique dès le branchement, sans redémarrage de l'ordinateur.
 
+Source: https://en.wikipedia.org/wiki/Plug_and_play
 
 
