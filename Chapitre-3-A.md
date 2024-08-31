@@ -40,6 +40,9 @@ SSD M.2
 
 SSD M.2 NVMe
 
+### [Guide de comparaison](https://www.macway.com/guide/20069/ssd-sata-vs-nvme)
 
 ### [Test de Vitesse](https://www.youtube.com/watch?v=V3AMz-xZ2VM)
+
+### [Test de Vitesse 2024](https://www.youtube.com/watch?v=PeS88O4rWB8)
 
