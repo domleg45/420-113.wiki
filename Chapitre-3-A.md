@@ -40,6 +40,11 @@ SSD M.2
 
 SSD M.2 NVMe
 
+### Vitesse SATA 3 vs NVME M.2
+Les cartes mères modernes utilisent SATA III, avec un débit maximal de 600 Mo/s, tandis que les vitesses des disques NVMe montent jusqu'à 3 500 Mo/s.
+
+Source: https://www.kingston.com/fr/blog/pc-performance/two-types-m2-vs-ssd
+
 ### [Guide de comparaison](https://www.macway.com/guide/20069/ssd-sata-vs-nvme)
 
 ### [Test de Vitesse](https://www.youtube.com/watch?v=V3AMz-xZ2VM)
