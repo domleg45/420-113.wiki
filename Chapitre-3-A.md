@@ -21,7 +21,7 @@ Regarder le flux d'information!
 ## Mémoire (SSD,HDD)
 
 ### Terme important
-NVMe : C'est une interface conçue spécialement pour les SSD. Elle est plus rapide que SATA. Sur une base théorique NVMe a un potentiel de 3 000 000 IOPs (opération d'entrées/sorties par seconde) vs 150 000 pour SATA. En pratique, La différence est moins grande, mais le potentiel de NVMe reste beaucoup plus grand.
+NVMe (Non-Volatile Memory Express) : C'est une interface conçue spécialement pour les SSD. Elle est plus rapide que SATA. Sur une base théorique NVMe a un potentiel de 3 000 000 IOPs (opération d'entrées/sorties par seconde) vs 150 000 pour SATA. En pratique, La différence est moins grande, mais le potentiel de NVMe reste beaucoup plus grand.
 
 M.2 : Signifie que le périphérique viendra se brancher directement sur la carte mère dans un port PCIe.
 
