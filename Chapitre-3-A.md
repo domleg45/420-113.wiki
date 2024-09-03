@@ -40,6 +40,9 @@ SSD M.2
 
 SSD M.2 NVMe
 
+### NVME clef B vs M
+https://www.partitionwizard.com/clone-disk/nvme-vs-m-2.html
+
 ### Vitesse SATA 3 vs NVME M.2
 Les cartes mères modernes utilisent SATA III, avec un débit maximal de 600 Mo/s, tandis que les vitesses des disques NVMe montent jusqu'à 3 500 Mo/s.
 
