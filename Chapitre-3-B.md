@@ -79,7 +79,7 @@ Copier le chemin absolu
 ouvrir l'invite de commande:
 windows + taper << invite de commande >>
 
-entrez la commande certutil -hashfile << VOTRE CHEMIN >> SHA256
+entrez la commande certutil -hashfile "VOTRE CHEMIN" SHA256
 
 Vérifier que ça donne bien :
 
