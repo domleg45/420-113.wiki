@@ -31,13 +31,26 @@ int main() {
 La commande suivante compile le programme; le fichier binaire exécutable qui est créé par la compilation se nomme `a.out`:
 
 ```sh
-info@debian:~$ gcc hello.c
+info@debian:~$ gcc hello.c 
 ```
+
+```sh
+info@debian:~$ gcc hello.c -o custom.out
+```
+
+
 
 Pour exécuter le programme, il suffit de l'appeler par son nom:
 ```sh
 info@debian:~$ /home/info/a.out
 ```
+
+ou
+
+```sh
+info@debian:~$ /home/info/custom.out
+```
+
 
 ### *Hello World* interprété
 Ici notre programme qui affiche "Bonjour" sera codé en langage *python*. Dans votre répertoire personnel, crééz un fichier source nommé *hello.py* et ajoutez-y la ligne suivante:
