@@ -182,6 +182,7 @@ Les options les plus courantes sont celles-ci (attention, pour la commande `ps` 
 | **u** | Affiche des colonnes supplémentaires, y compris le nom de l'utilisateur associé | <nobr>`ps u`</nobr> |
 | **x** | Affiche les processus lancés même ceux qui ne sont pas associés à un terminal | <nobr>`ps x`</nobr>  |
 | **-e** | Affiche tous les processus sans restriction | <nobr>`ps -e`</nobr> |
+| **-f** | Affiche un format de colonne complet avec plus d'informations | <nobr>`ps -f`</nobr> |
 
 Il est possible de combiner des options, par exemple `ps -e u`.
 
