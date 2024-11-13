@@ -324,3 +324,10 @@ Pour afficher le nom (1er élément) de l'utilisateur suivi de son ID (3e élém
 info@debian:~$ cut -d':' -f1,3 /etc/passwd
 ```
 
+### `xargs`
+Cette commande prend le flux de données en entré, puis exécute la ligne de commande avec ce flux. Il passe en fait en argument le flux à la commande choisie.
+
+```
+info@debian:~$ find /home/dominic/ -type f -name hos* | xargs cat
+```
+Dans cet exemple, on cherche des fichiers commençant par hos et on affiche le contenu de chaque fichier (cat).
