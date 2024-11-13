@@ -331,3 +331,8 @@ Cette commande prend le flux de données en entré, puis exécute la ligne de co
 info@debian:~$ find /home/dominic/ -type f -name hos* | xargs cat
 ```
 Dans cet exemple, on cherche des fichiers commençant par hos et on affiche le contenu de chaque fichier (cat).
+
+| Option | Utilité | 
+| ------ | ------- | 
+| -n | Effectuer la commande à toutes les x fois. Où x est le chiffre est après -n |
+| -d | Afficher jusqu'au delimiteur fournit après le -d |
