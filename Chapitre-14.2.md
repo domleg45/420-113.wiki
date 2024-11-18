@@ -16,10 +16,6 @@ Apr 27 20:21:57 ubusrv systemd[1]: Started Session 3 of user olivier.
 Apr 27 20:22:28 ubusrv systemd[1]: Reloading.
 ```
 
-### `/var/log/messages`
-Regroupe des messages non-prioritaires provenant de diverses sources. Le format est semblable à celui de *syslog*.
-
-
 ### `/var/log/auth.log`
 Contient tous les messages associés à un processus d'authentification: utilisation de *sudo*, ouvertures de session (réussies ou non), connexions par *ssh*, etc. Le format est semblable à celui de *syslog*.
 
