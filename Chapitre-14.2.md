@@ -94,7 +94,7 @@ Affiche les messages depuis / jusqu'à l'instant spécifié. Celui-ci doit être
 ```
 journalctl --since 2022-08-23 10:30:00
 journalctl --until 17:23:20
-journalctl --since 30 min ago
+journalctl --since "30 min ago"
 ```
 
 ### `_UID`
