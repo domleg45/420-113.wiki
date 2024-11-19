@@ -120,6 +120,17 @@ Périphérique Amorçage Début       Fin  Secteurs Taille Id Type
 Dans cet exemple, on voit des informations supplémentaires sur les disques vus [plus haut](#noms-des-partitions), plus spécifiquement: l'endroit où chaque partition commence et finit sur le disque physique, son type ("linux" désigne *ext2*, *ext3* ou *ext4*) et sa taille.
 
 
+
+### Formater un disque
+
+Si par exemple vous insérez une clef usb. Il est possible en ayant son information ('/dev/sdb1'), de formater le disque.
+```
+info@debian:~$ sudo mkfs -t ext4 /dev/sdb1
+
+```
+
+
+
 ### `mount`
 Cette commande permet de monter le système de fichier d'une partition.
 
@@ -129,6 +140,12 @@ info@debian:~$ mount |grep "/dev/sd"
 /dev/sda1 on / type ext4 (rw,relatime,errors=remount-ro)
 ```
 Dans cet exemple on voit que la partition `/dev/sda1` est montée sur `/`, la racine; donc c'est le disque principal du système d'exploitation.
+
+Voici un exemple avc mount pour une clef usb:
+
+```
+info@debian:~$ sudo mount /dev/sdb1 /media/user/usb
+```
 
 > Un *point de montage* est le répertoire dans la hiérarchie à partir duquel on accède au périphérique de stockage. Par exemple si une clé USB correspond au périphérique `/dev/sdc1` et qu'on lui donne le point de montage `/media/usb`, alors on pourra voir le contenu de la clé USB avec la commande `ls /media/usb`.  
 
