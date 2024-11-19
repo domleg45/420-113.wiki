@@ -66,6 +66,8 @@ Le fichier d'échange ("swapfile") est un fichier qui est utilisé, à la base, 
 
 Il y a plusieurs opinions sur la taille idéale du fichier *swap*; mais au minimum sa taille doit être 1/5 de la quantité de mémoire du système.  
 
+
+
 ### `fdisk`
 La commande `fdisk` permet de créer, supprimer ou modifier des partitions dans linux. C'est une commande qui est principalement utilisée de manière *interactive*: lorsqu'on la lance, on doit choisir des options et répondre à des questions pour effectuer les tâches et arriver au résultat souhaité:
 
@@ -166,6 +168,10 @@ La commande `umount` sert à démonter un système de fichiers. Elle a comme arg
 ```
 info@debian:~$ umount /media
 ```
+
+### `lsblk`
+
+Il commande lsblk permet de voir la liste des disques sur votre système avec les points de montage.
 
 ### `du`
 Permet de voir l'espace occupé par un répertoire et ses sous-répertoires ("disk use"). Son argument est le répertoire visé; si on n'en spécifie pas, `du` partira de la racine. Par exemple, la commande suivante affiche l'espace total (en MB) occupé par le répertoire `/home/info`:
